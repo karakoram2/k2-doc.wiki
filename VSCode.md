@@ -26,6 +26,8 @@ pipでpre-commitをインストール：[公式](https://pre-commit.com/index.ht
 
 commit時に、.pre-commit-config.yamlに設定されたチェックを実行してくれる。
 
+[https://github.com/karakoram2/k2-batch/blob/master/.pre-commit-config.yaml](https://github.com/karakoram2/k2-batch/blob/master/.pre-commit-config.yaml)
+
 ## フォーマットの設定
 
 1. フォーマッターをblackに指定
