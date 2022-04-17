@@ -12,11 +12,11 @@
 ## Linter、Formatter
 Linter：flake8
 
-→ pre-commitで静的解析を実行
+→ pre-commitでcommit時に静的解析を実行
 
 Formatter：black
 
-→ pre-commitと保存時にフォーマットを実行
+→ commit時及びファイルの保存時にフォーマットを実行
 
 ## pre-commitの利用準備
 
