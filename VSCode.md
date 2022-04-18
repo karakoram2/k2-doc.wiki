@@ -46,4 +46,11 @@ backが入っていないと、インストールを促されるので、イン�
 チェックを入れる
 ![スクリーンショット 2022-04-17 22 22 07](https://user-images.githubusercontent.com/29446299/163716213-69502e16-548a-454e-ba18-652c7dccbe2c.png)
 
+setting.jsonを開き、以下の設定を追加する
+```
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": true
+    }
+```
+
 
